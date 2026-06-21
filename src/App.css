@@ -1,0 +1,304 @@
+#root {
+  width: 100%;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-size: 16px;
+  font-family: 'Courier New', Courier, monospace;
+  background:
+    radial-gradient(circle at top left, var(--page-glow-left), transparent 24%),
+    radial-gradient(circle at top right, var(--page-glow-right), transparent 22%),
+    linear-gradient(180deg, var(--page-gradient-start) 0%, var(--page-gradient-end) 100%);
+}
+
+body h2 {
+  color: var(--text-h);
+  letter-spacing: 0.02em;
+}
+
+body p {
+  color: var(--text);
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background:
+    linear-gradient(135deg, var(--header-gradient-start) 0%, var(--header-gradient-middle) 55%, var(--header-gradient-end) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 16px 36px rgba(9, 20, 31, 0.18);
+  backdrop-filter: blur(10px);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0 24px;
+  z-index: 1000;
+  margin-bottom: 120px;
+}
+
+header h2 {
+  color: var(--header-text);
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.header-back,
+.header-placeholder {
+  min-width: 64px;
+}
+
+.header-back {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: transparent;
+  color: var(--header-text);
+  border-radius: 12px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.header-placeholder {
+  display: inline-block;
+  height: 1px;
+}
+
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  right: 0;  
+  width: 100%;
+  height: 70px;
+  background:
+    linear-gradient(135deg, var(--header-gradient-start) 0%, var(--header-gradient-middle) 55%, var(--header-gradient-end) 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 -12px 30px rgba(9, 20, 31, 0.16);
+}
+
+.footer-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+
+  height: 70px;
+  background:
+    linear-gradient(135deg, var(--header-gradient-start) 0%, var(--header-gradient-middle) 55%, var(--header-gradient-end) 100%);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  z-index: 1000;
+  padding: 0 24px;
+  border-top-left-radius: 22px;
+  border-top-right-radius: 22px;
+}
+
+.footer-link {
+  text-decoration: none;
+  min-width: 72px;
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link.active {
+  background-color: var(--footer-overlay);
+}
+
+.footer-text {
+  color: var(--menu-text);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.settings {
+  padding: 16px;
+  margin-bottom: 120px;
+  margin-top: 250px;
+}
+
+.parks {
+  padding: 16px;
+  margin-top: 140px;
+  margin-bottom: 120px;
+}
+
+.parks h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.cards-container {
+  display: grid;
+  gap: 16px;
+}
+
+.park-card {
+  background: var(--surface);
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.park-card h3 {
+  margin: 0 0 8px;
+  color: var(--text-h);
+}
+
+
+.park-card p {
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.settings-card {
+  background: var(--surface);
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.settings h2 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.settings-card p {
+  color: var(--text-h);
+}
+
+.settings-card input[type="date"] {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  margin-bottom: 10px;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+label {
+  color: var(--text-h);
+}
+
+.apply-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--header-gradient-middle) 100%);
+  color: var(--button-text);
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 10px 24px var(--button-shadow);
+}
+
+.events-container {
+  margin-top: 120px;
+}
+
+@media (hover: hover) {
+  .footer-link:hover {
+    background-color: var(--footer-overlay);
+    transform: translateY(-1px);
+  }
+
+  .apply-btn:hover {
+    filter: brightness(1.05);
+  }
+}
+
+
+.events {
+  padding: 33px 16px;
+  margin-top: 100px;
+}
+
+.events h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.events-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.park-card img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.weather-container {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(220px, 78%);
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 12px;
+}
+
+.weather-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 16px;
+  scroll-snap-align: start;
+}
+
+.weather-icon-frame {
+  width: 96px;
+  height: 96px;
+  color: #1c3e60;
+  margin: 12px 0;
+}
+
+.weather-icon-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.weather-icon-svg path {
+  fill: none;
+  stroke: #1c3e60;
+  stroke-width: 1;
+  stroke-dasharray: 50;
+  stroke-dashoffset: 200;
+  transition: stroke-dasharray 2s ease, stroke-dashoffset 2s ease;
+}
+
+.weather-icon-frame:hover .weather-icon-svg path {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 0;
+}

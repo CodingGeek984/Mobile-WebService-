@@ -1,0 +1,16 @@
+{
+  "name": "Mobile Web Service",
+  "short_name": "CityMobile",
+  "description": "Mobile web service with carparks, events, weather and settings.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1a2a",
+  "theme_color": "#0b1a2a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
